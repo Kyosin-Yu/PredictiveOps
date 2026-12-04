@@ -1,6 +1,6 @@
 # PredictiveOps
 
-Project developed for **Taylor's Dormathon 2026**.
+Project developed for **Taylor's Dormathon 2026**. An aircraft engine predictive maintenance prototype using machine learning to estimate remaining useful life and visualize sensor history. Built with React and FastAPI using NASA C-MAPSS data.
 
 ## Track
 
